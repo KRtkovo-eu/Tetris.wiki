@@ -1,3 +1,4 @@
+# How to play TETRIS for Windows
 ![](https://images.krtkovo.eu/tetris/303.png)
 
 ## Controls
